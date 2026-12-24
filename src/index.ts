@@ -1,0 +1,25 @@
+export {
+  mountArcade,
+  type ArcadeInstance,
+  type GraphicsQualityPreset,
+  type MachineAudioPort,
+  type MountOptions,
+  type QualityPreset,
+} from './mountApp';
+export {
+  ARCADE_BAYS,
+  BAY_SPACING,
+  MACHINE_REGISTRY,
+  buildBayConfigs,
+  buildMachinePath,
+  computeBayWorldX,
+  getMachineManifest,
+  getMachineSlug,
+  resolveMachineFromPathname,
+  type MachineBayConfig,
+  type MachineControlScheme,
+  type MachineId,
+  type MachineKind,
+  type MachineManifest,
+  type PlayCameraProfile,
+} from './machines/registry';

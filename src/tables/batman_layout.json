@@ -1,0 +1,403 @@
+{
+  "id": "batman_1991",
+  "name": "BATMAN (1991)",
+  "manufacturer": "DATA EAST",
+  "width": 0.56,
+  "length": 1.1,
+  "halfWidth": 0.28,
+  "halfLength": 0.55,
+  "tiltDeg": 6.5,
+  "playfieldHeightY": 0.92,
+
+  "shooterDividerX": 0.23,
+  "shooterDividerHalfThick": 0.004,
+  "shooterDividerTopY": -0.35,
+  "shooterLaneCenterX": 0.257,
+  "mainPlayfieldLeftX": -0.275,
+  "mainPlayfieldRightX": 0.226,
+  "playfieldCenterX": -0.0245,
+
+  "ballRadius": 0.0145,
+  "ballsPerGame": 3,
+  "drainY": 0.515,
+
+  "plunger": {
+    "x": 0.257,
+    "restY": 0.445,
+    "ballSpawnY": 0.418,
+    "maxPullDistance": 0.075
+  },
+
+  "topArch": {
+    "centerX": 0.0,
+    "centerY": -0.33,
+    "rx": 0.28,
+    "ry": 0.218,
+    "segments": 72
+  },
+
+  "shooterGate": [
+    { "x": 0.23, "y": -0.35 },
+    { "x": 0.264, "y": -0.405 }
+  ],
+
+  "shooterUpperGuideEnd": {
+    "x": 0.168,
+    "y": -0.418
+  },
+
+  "shooterMouthGate": {
+    "start": { "x": 0.168, "y": -0.418 },
+    "end": { "x": 0.188, "y": -0.495 }
+  },
+
+  "batcaveFunnel": {
+    "cx": -0.064,
+    "mouthY": -0.03,
+    "taperEndY": -0.115,
+    "mouthFlare": 0.02
+  },
+
+  "jokerRampCorridor": {
+    "cx": -0.196,
+    "entryY": -0.075,
+    "neckY": -0.115,
+    "topY": -0.388,
+    "mouthFlare": 0.008,
+    "cowlRy": 0.036
+  },
+
+  "standupStrikeProudOffset": 0.0045,
+
+  "museumEjectOffset": {
+    "x": -0.022,
+    "y": 0.028
+  },
+
+  "axisChemicalRamp": {
+    "startY": 0.28,
+    "peakY": -0.34,
+    "endY": -0.455,
+    "maxHeight": 0.036,
+    "skillShotLanes": [
+      { "id": "skill_1", "laneId": "top_lane_3", "x": 0.055, "y": -0.448, "points": 250000 },
+      { "id": "skill_2", "laneId": "top_lane_2", "x": -0.005, "y": -0.448, "points": 500000 },
+      { "id": "skill_3", "laneId": "top_lane_1", "x": -0.065, "y": -0.448, "points": 1000000 }
+    ]
+  },
+
+  "flippers": {
+    "left": {
+      "pivotX": -0.134,
+      "pivotY": 0.398,
+      "length": 0.088,
+      "baseRadius": 0.0115,
+      "tipRadius": 0.0075,
+      "restAngle": 0.46,
+      "activeAngle": -0.5
+    },
+    "right": {
+      "pivotX": 0.085,
+      "pivotY": 0.398,
+      "length": 0.088,
+      "baseRadius": 0.0115,
+      "tipRadius": 0.0075,
+      "restAngle": -0.46,
+      "activeAngle": 0.5
+    }
+  },
+
+  "topLaneDividers": [
+    { "x": -0.095, "yTop": -0.478, "yBottom": -0.422, "radius": 0.005 },
+    { "x": -0.035, "yTop": -0.478, "yBottom": -0.422, "radius": 0.005 },
+    { "x": 0.025, "yTop": -0.478, "yBottom": -0.422, "radius": 0.005 },
+    { "x": 0.085, "yTop": -0.478, "yBottom": -0.422, "radius": 0.005 }
+  ],
+
+  "rolloverLanes": [
+    { "id": "top_lane_1", "group": "top", "x": -0.065, "y": -0.45, "radius": 0.02, "points": 25000, "color": 16765286, "emissive": 16755200 },
+    { "id": "top_lane_2", "group": "top", "x": -0.005, "y": -0.45, "radius": 0.02, "points": 25000, "color": 16765286, "emissive": 16755200 },
+    { "id": "top_lane_3", "group": "top", "x": 0.055, "y": -0.45, "radius": 0.02, "points": 25000, "color": 16765286, "emissive": 16755200 },
+    { "id": "left_outlane", "group": "outlane", "x": -0.256, "y": 0.295, "radius": 0.015, "points": 30000, "color": 16735351, "emissive": 16720452 },
+    { "id": "left_inlane", "group": "inlane", "x": -0.207, "y": 0.295, "radius": 0.016, "points": 30000, "color": 16765286, "emissive": 16755200 },
+    { "id": "right_inlane", "group": "inlane", "x": 0.158, "y": 0.295, "radius": 0.016, "points": 30000, "color": 16765286, "emissive": 16755200 },
+    { "id": "right_outlane", "group": "outlane", "x": 0.207, "y": 0.295, "radius": 0.015, "points": 30000, "color": 16735351, "emissive": 16720452 }
+  ],
+
+  "turboBumpers": [
+    { "id": "turbo_bumper_1", "x": -0.052, "y": -0.348, "radius": 0.022, "points": 15000, "superPoints": 100000, "color": 16742144, "emissive": 16733952 },
+    { "id": "turbo_bumper_2", "x": 0.044, "y": -0.342, "radius": 0.022, "points": 15000, "superPoints": 100000, "color": 16742144, "emissive": 16733952 },
+    { "id": "turbo_bumper_3", "x": 0.048, "y": -0.238, "radius": 0.022, "points": 15000, "superPoints": 100000, "color": 16742144, "emissive": 16733952 }
+  ],
+
+  "flugelheimMuseum": {
+    "dropWall": {
+      "id": "museum_drop_wall",
+      "x": 0.157,
+      "y": -0.269,
+      "width": 0.08,
+      "thickness": 0.012,
+      "angle": 0.43
+    },
+    "lockSensor": {
+      "x": 0.172,
+      "y": -0.304,
+      "radius": 0.025
+    },
+    "ejectVelocity": { "x": -0.62, "y": 0.72 },
+    "outerWalls": [
+      [
+        { "x": 0.12, "y": -0.286 },
+        { "x": 0.12, "y": -0.312 },
+        { "x": 0.226, "y": -0.355 },
+        { "x": 0.226, "y": -0.268 },
+        { "x": 0.194, "y": -0.252 }
+      ]
+    ],
+    "batmanInserts": [
+      { "letter": "B", "x": 0.104, "y": -0.224 },
+      { "letter": "A", "x": 0.132, "y": -0.212 },
+      { "letter": "T", "x": 0.16, "y": -0.20 },
+      { "letter": "M", "x": 0.114, "y": -0.184 },
+      { "letter": "A", "x": 0.142, "y": -0.172 },
+      { "letter": "N", "x": 0.17, "y": -0.16 }
+    ]
+  },
+
+  "batcaveRamp": {
+    "trackHalfWidth": 0.028,
+    "railThickness": 0.005,
+    "samplesPerSegment": 10,
+    "entrySensor": { "x": -0.064, "y": -0.056, "radius": 0.028 },
+    "entryMinUpwardSpeed": 0.22,
+    "fallbackExitY": -0.036,
+    "crestSensor": { "x": -0.064, "y": -0.248, "radius": 0.025 },
+    "hoodOuterDeflector": [
+      { "x": -0.098, "y": -0.072 },
+      { "x": -0.102, "y": -0.228 },
+      { "x": -0.064, "y": -0.268 },
+      { "x": -0.026, "y": -0.228 },
+      { "x": -0.03, "y": -0.072 }
+    ],
+    "climbControlPoints": [
+      { "x": -0.064, "y": -0.048, "height": 0.0 },
+      { "x": -0.064, "y": -0.135, "height": 0.032 },
+      { "x": -0.064, "y": -0.235, "height": 0.064 },
+      { "x": -0.064, "y": -0.285, "height": 0.068 }
+    ],
+    "leftReturnControlPoints": [
+      { "x": -0.064, "y": -0.285, "height": 0.068 },
+      { "x": -0.132, "y": -0.255, "height": 0.064 },
+      { "x": -0.178, "y": -0.135, "height": 0.052 },
+      { "x": -0.205, "y": 0.045, "height": 0.036 },
+      { "x": -0.207, "y": 0.21, "height": 0.012 }
+    ],
+    "rightReturnControlPoints": [
+      { "x": -0.064, "y": -0.285, "height": 0.068 },
+      { "x": 0.028, "y": -0.245, "height": 0.064 },
+      { "x": 0.118, "y": -0.125, "height": 0.052 },
+      { "x": 0.156, "y": 0.045, "height": 0.036 },
+      { "x": 0.158, "y": 0.21, "height": 0.012 }
+    ],
+    "leftExitDrop": { "x": -0.207, "y": 0.21, "vx": 0.0, "vy": 0.42 },
+    "rightExitDrop": { "x": 0.158, "y": 0.21, "vx": 0.0, "vy": 0.42 }
+  },
+
+  "jokerRamp": {
+    "trackHalfWidth": 0.032,
+    "railThickness": 0.005,
+    "entrySensor": { "x": -0.196, "y": -0.092, "radius": 0.028 },
+    "entryMinUpwardSpeed": 0.22,
+    "fallbackExitY": -0.064,
+    "playfieldRightWall": [
+      { "x": -0.234, "y": -0.45 },
+      { "x": -0.158, "y": -0.405 },
+      { "x": -0.158, "y": -0.098 }
+    ],
+    "rampCenterline": [
+      { "x": -0.196, "y": -0.082, "height": 0.0 },
+      { "x": -0.196, "y": -0.195, "height": 0.032 },
+      { "x": -0.196, "y": -0.31, "height": 0.056 },
+      { "x": -0.196, "y": -0.415, "height": 0.066 }
+    ],
+    "holes": {
+      "leftEye": { "id": "joker_left_eye", "x": -0.216, "y": -0.372, "radius": 0.019, "points": 2000000 },
+      "rightEye": { "id": "joker_right_eye", "x": -0.176, "y": -0.372, "radius": 0.019, "points": 2000000 },
+      "mouth": { "id": "joker_mouth", "x": -0.196, "y": -0.296, "radius": 0.018, "unlitPoints": 500000, "litPoints": 4000000 }
+    },
+    "subwayTrack": {
+      "durationSec": 0.72,
+      "depthY": -0.032,
+      "exitX": -0.236,
+      "exitY": -0.006,
+      "ejectVelocity": { "x": 0.62, "y": 0.64 }
+    }
+  },
+
+  "mysteryScoop": {
+    "id": "left_mystery_scoop",
+    "x": -0.242,
+    "y": -0.014,
+    "radius": 0.021,
+    "holdSec": 0.55,
+    "ejectVelocity": { "x": 0.65, "y": 0.58 }
+  },
+
+  "standupBanks": [
+    {
+      "id": "young_jack",
+      "name": "YOUNG JACK",
+      "clearBonus": 1000000,
+      "targets": [
+        { "id": "young_jack_1", "x": -0.26, "y": 0.048, "width": 0.032, "thickness": 0.01, "angle": 1.44, "points": 50000, "color": 16765286, "emissive": 16755200 },
+        { "id": "young_jack_2", "x": -0.255, "y": 0.084, "width": 0.032, "thickness": 0.01, "angle": 1.44, "points": 50000, "color": 16765286, "emissive": 16755200 },
+        { "id": "young_jack_3", "x": -0.25, "y": 0.12, "width": 0.032, "thickness": 0.01, "angle": 1.44, "points": 50000, "color": 16765286, "emissive": 16755200 }
+      ]
+    },
+    {
+      "id": "old_jack",
+      "name": "OLD JACK",
+      "clearBonus": 2000000,
+      "targets": [
+        { "id": "old_jack_1", "x": 0.206, "y": -0.048, "width": 0.034, "thickness": 0.01, "angle": 1.7, "points": 75000, "color": 12533244, "emissive": 10824234 },
+        { "id": "old_jack_2", "x": 0.201, "y": -0.009, "width": 0.034, "thickness": 0.01, "angle": 1.7, "points": 75000, "color": 12533244, "emissive": 10824234 },
+        { "id": "old_jack_3", "x": 0.196, "y": 0.03, "width": 0.034, "thickness": 0.01, "angle": 1.7, "points": 75000, "color": 12533244, "emissive": 10824234 }
+      ]
+    }
+  ],
+
+  "slingshots": [
+    {
+      "id": "slingshot_left",
+      "side": "left",
+      "vertices": [
+        { "x": -0.18, "y": 0.238 },
+        { "x": -0.18, "y": 0.305 },
+        { "x": -0.112, "y": 0.326 }
+      ],
+      "kickNormal": { "x": 0.66, "y": -0.751 },
+      "points": 10000,
+      "color": 16765286,
+      "emissive": 16755200
+    },
+    {
+      "id": "slingshot_right",
+      "side": "right",
+      "vertices": [
+        { "x": 0.131, "y": 0.238 },
+        { "x": 0.131, "y": 0.305 },
+        { "x": 0.063, "y": 0.326 }
+      ],
+      "kickNormal": { "x": -0.66, "y": -0.751 },
+      "points": 10000,
+      "color": 16765286,
+      "emissive": 16755200
+    }
+  ],
+
+  "inlaneGuides": {
+    "leftDivider": [
+      { "x": -0.235, "y": 0.205 },
+      { "x": -0.235, "y": 0.3396 },
+      { "x": -0.1375, "y": 0.388 }
+    ],
+    "rightDivider": [
+      { "x": 0.186, "y": 0.205 },
+      { "x": 0.186, "y": 0.3396 },
+      { "x": 0.0885, "y": 0.388 }
+    ],
+    "leftApron": [
+      { "x": -0.28, "y": 0.378 },
+      { "x": -0.082, "y": 0.502 },
+      { "x": -0.082, "y": 0.55 }
+    ],
+    "rightApron": [
+      { "x": 0.226, "y": 0.378 },
+      { "x": 0.033, "y": 0.502 },
+      { "x": 0.033, "y": 0.55 }
+    ],
+    "railRadius": 0.004
+  },
+
+  "sideCheeks": [
+    {
+      "id": "joker_outer_fascia",
+      "vertices": [
+        { "x": -0.28, "y": -0.33 },
+        { "x": -0.234, "y": -0.45 },
+        { "x": -0.234, "y": -0.088 },
+        { "x": -0.28, "y": -0.06 }
+      ],
+      "restitution": 0.45,
+      "color": 6763161
+    },
+    {
+      "id": "left_young_jack_backing",
+      "vertices": [
+        { "x": -0.28, "y": 0.008 },
+        { "x": -0.253, "y": 0.036 },
+        { "x": -0.247, "y": 0.136 },
+        { "x": -0.28, "y": 0.142 }
+      ],
+      "restitution": 0.52,
+      "color": 16765286
+    },
+    {
+      "id": "left_outlane_deflector",
+      "vertices": [
+        { "x": -0.28, "y": 0.13 },
+        { "x": -0.231, "y": 0.152 },
+        { "x": -0.28, "y": 0.172 }
+      ],
+      "restitution": 0.58,
+      "color": 16765286
+    },
+    {
+      "id": "right_old_jack_backing",
+      "vertices": [
+        { "x": 0.226, "y": -0.102 },
+        { "x": 0.199, "y": -0.068 },
+        { "x": 0.193, "y": 0.05 },
+        { "x": 0.226, "y": 0.072 }
+      ],
+      "restitution": 0.52,
+      "color": 10824234
+    },
+    {
+      "id": "right_outlane_deflector",
+      "vertices": [
+        { "x": 0.226, "y": 0.13 },
+        { "x": 0.182, "y": 0.152 },
+        { "x": 0.226, "y": 0.172 }
+      ],
+      "restitution": 0.58,
+      "color": 16765286
+    }
+  ],
+
+  "posts": [
+    { "x": -0.233, "y": 0.205, "radius": 0.0085, "color": 16765286 },
+    { "x": 0.184, "y": 0.205, "radius": 0.0085, "color": 16765286 },
+    { "x": -0.158, "y": -0.098, "radius": 0.008, "color": 10824234 },
+    { "x": -0.098, "y": -0.072, "radius": 0.008, "color": 16765286 },
+    { "x": -0.03, "y": -0.072, "radius": 0.008, "color": 16765286 },
+    { "x": 0.122, "y": -0.292, "radius": 0.008, "color": 10079487 }
+  ],
+
+  "inserts": {
+    "shootAgain": { "x": -0.0245, "y": 0.448 },
+    "bonusMultipliers": [
+      { "mult": 2, "x": -0.066, "y": 0.312 },
+      { "mult": 4, "x": -0.0245, "y": 0.312 },
+      { "mult": 6, "x": 0.017, "y": 0.312 }
+    ],
+    "rampValues": [
+      { "id": "1_MILLION", "label": "1 MILLION", "x": -0.064, "y": 0.012 },
+      { "id": "SUPER_TURBOS", "label": "100K TURBOS", "x": -0.014, "y": 0.012 },
+      { "id": "FAST_MONEY", "label": "FAST MONEY", "x": -0.064, "y": 0.056 },
+      { "id": "MILLION_PLUS", "label": "1M PLUS", "x": -0.014, "y": 0.056 },
+      { "id": "MAX_MULTIPLIER", "label": "MAX 6X", "x": -0.064, "y": 0.1 },
+      { "id": "INSTANT_2_BALL", "label": "INSTANT 2B", "x": -0.014, "y": 0.1 }
+    ]
+  }
+}

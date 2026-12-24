@@ -1,0 +1,77 @@
+export {
+  MULTIBALL_STEEL_BALL_SCALE,
+  addCapsuleSegmentChain,
+  applySurfaceMaterial,
+  computeRapidKickerMultiplier,
+  createLaneDividerCollider,
+  createPinballRigidBody,
+  createPopBumperCollider,
+  createRoundSlingshotCollider,
+  createRubberPostCollider,
+  createSeededMulberry32,
+  createSideCheekCollider,
+  createSplitSlingshotColliders,
+  createTargetCuboidCollider,
+  makeCollisionGroups,
+  sampleBoundedDeflectionRad,
+  type BallBaseMaterialScale,
+  type LaneDividerSpec,
+  type PopBumperSpec,
+  type RapidKickerChainState,
+  type RapidKickerDecayConfig,
+  type RubberPostSpec,
+  type SideCheekSpec,
+  type SplitSlingshotColliders,
+  type TargetCuboidSpec,
+} from './ColliderPrimitives';
+
+export {
+  BATMAN_AIM_FAN,
+  SPACE_CADET_AIM_FAN,
+  applyAimedFlipperShotTransfer,
+  buildFlipperHullPoints,
+  createKinematicFlipper,
+  stepKinematicFlipper,
+  type FlipperAimFan,
+  type FlipperGeometryDef,
+  type FlipperShotDef,
+  type FlipperShotKinematics,
+  type FlipperSweepKinematics,
+} from './FlipperMechanics';
+
+export {
+  buildEllipticalArchPoints,
+  buildOffsetRampRails,
+  catmullRomScalar,
+  interpolateRampSample,
+  projectPointOntoRampSpline,
+  sampleCatmullRomRamp,
+  type ArchSpec,
+  type ArchTraversalMode,
+  type CatmullEndpointMode,
+  type RampEntryFlare,
+  type RampPoint,
+  type RampSplineProjection,
+  type Vec2,
+} from './SplineTransport';
+
+export {
+  applyWatchdogInwardNudge,
+  createWatchdogState,
+  isBallCradledOnFlipper,
+  stepAntiStuckWatchdog,
+  type FlipperCradleZoneOptions,
+  type StepAntiStuckWatchdogOptions,
+  type WatchdogState,
+} from './BallWatchdog';
+
+export {
+  BaseTableStateMachine,
+  type BaseTableConfig,
+  type BaseTablePhysicsPort,
+  type BaseTableSnapshot,
+  type EnqueueCalloutOptions,
+  type TableCallout,
+  type TableCameraMode,
+  type TableMachineState,
+} from './BaseTableStateMachine';

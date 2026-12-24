@@ -1,0 +1,23 @@
+{
+  "profile": "original_rom",
+  "label": "1991 ROM",
+  "generatedAt": "2026-11-27T05:14:31.092Z",
+  "totalFiles": 0,
+  "events": {
+    "main_theme": [],
+    "multiball_theme": [],
+    "joker_mode": [],
+    "jackpot": [],
+    "skill_shot": [],
+    "batcave_ramp": [],
+    "museum_open": [],
+    "joker_callout": [],
+    "batman_callout": [],
+    "bumper": [],
+    "slingshot": [],
+    "flipper": [],
+    "plunger": [],
+    "drain": [],
+    "attract": []
+  }
+}

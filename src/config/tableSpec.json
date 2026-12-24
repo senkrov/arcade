@@ -1,0 +1,1219 @@
+{
+  "width": 0.56,
+  "length": 1.1,
+  "halfWidth": 0.28,
+  "halfLength": 0.55,
+  "tiltDeg": 6.5,
+  "playfieldHeightY": 0.92,
+
+  "shooterDividerX": 0.23,
+  "shooterDividerHalfThick": 0.004,
+  "shooterDividerTopY": -0.355,
+  "shooterLaneCenterX": 0.257,
+  "mainPlayfieldLeftX": -0.276,
+  "mainPlayfieldRightX": 0.226,
+  "playfieldCenterX": -0.025,
+
+  "ballRadius": 0.0125,
+
+  "plunger": {
+    "x": 0.257,
+    "restY": 0.445,
+    "ballSpawnY": 0.418,
+    "maxPullDistance": 0.075
+  },
+
+  "topArch": {
+    "centerX": 0.0,
+    "centerY": -0.33,
+    "rx": 0.28,
+    "ry": 0.218,
+    "segments": 72
+  },
+
+  "shooterGate": [
+    { "x": 0.23, "y": -0.355 },
+    { "x": 0.264, "y": -0.408 }
+  ],
+
+  "shooterMouthGate": {
+    "start": { "x": 0.152, "y": -0.402 },
+    "end": { "x": 0.176, "y": -0.502 }
+  },
+
+  "shooterEscapeRoofStart": {
+    "x": 0.152,
+    "y": -0.402
+  },
+
+  "launchDeckEntryBounds": {
+    "minX": -0.258,
+    "maxX": -0.162,
+    "minY": 0.008
+  },
+
+  "hyperspaceChute": {
+    "pocketX": 0.144,
+    "pocketY": -0.362,
+    "pocketRadius": 0.024,
+    "holdX": 0.146,
+    "holdY": -0.356,
+    "ejectX": 0.162,
+    "ejectY": -0.342
+  },
+
+  "wormhole2Alcove": {
+    "pocketX": -0.114,
+    "pocketY": -0.356,
+    "pocketRadius": 0.022,
+    "ejectX": -0.168,
+    "ejectY": -0.376,
+    "ejectDir": { "x": -0.82, "y": 0.57 }
+  },
+
+  "skillShot": {
+    "gateYs": [0.25, 0.14, 0.03, -0.08, -0.19, -0.3],
+    "pointsByTier": [15000, 30000, 75000, 30000, 15000, 7500],
+    "escapeCatchY": 0.29,
+    "escapeEjectX": -0.166,
+    "escapeEjectY": 0.235,
+    "escapeHoldSec": 0.42,
+    "escapeEjectSpeed": 0.42
+  },
+
+  "flippers": {
+    "left": {
+      "pivotX": -0.116,
+      "pivotY": 0.4,
+      "length": 0.074,
+      "baseRadius": 0.0105,
+      "tipRadius": 0.0068,
+      "restAngle": 0.52,
+      "activeAngle": -0.56
+    },
+    "right": {
+      "pivotX": 0.066,
+      "pivotY": 0.4,
+      "length": 0.074,
+      "baseRadius": 0.0105,
+      "tipRadius": 0.0068,
+      "restAngle": -0.52,
+      "activeAngle": 0.56
+    }
+  },
+
+  "centerPost": {
+    "x": -0.025,
+    "y": 0.446,
+    "radius": 0.0085,
+    "durationSec": 8.0,
+    "maxHits": 1
+  },
+
+  "redeployLed": {
+    "x": -0.025,
+    "y": 0.422,
+    "durationSec": 0.0
+  },
+
+  "replayLeds": {
+    "left": { "x": -0.118, "y": 0.508 },
+    "right": { "x": 0.072, "y": 0.508 }
+  },
+
+  "rightSecondaryKicker": {
+    "x": 0.204,
+    "y": 0.208,
+    "radius": 0.022,
+    "holdSec": 0.18,
+    "ejectX": 0.257,
+    "ejectY": 0.16,
+    "ejectSpeed": 1.68
+  },
+
+  "extraBallLeds": {
+    "left": { "x": -0.254, "y": 0.242 },
+    "right": { "x": 0.204, "y": 0.242 }
+  },
+
+  "kickbackPathLeds": {
+    "left": [
+      { "x": -0.254, "y": 0.334 },
+      { "x": -0.254, "y": 0.262 },
+      { "x": -0.254, "y": 0.214 }
+    ],
+    "right": [
+      { "x": 0.204, "y": 0.334 },
+      { "x": 0.204, "y": 0.262 },
+      { "x": 0.204, "y": 0.214 }
+    ]
+  },
+
+  "kickbacks": [
+    {
+      "id": "kickback_left",
+      "side": "left",
+      "x": -0.254,
+      "y": 0.365,
+      "radius": 0.016,
+      "holdSec": 0.5,
+      "kickSpeed": 2.85,
+      "gateStart": { "x": -0.232, "y": 0.352 },
+      "gateEnd": { "x": -0.274, "y": 0.328 }
+    },
+    {
+      "id": "kickback_right",
+      "side": "right",
+      "x": 0.204,
+      "y": 0.365,
+      "radius": 0.016,
+      "holdSec": 0.5,
+      "kickSpeed": 2.85,
+      "gateStart": { "x": 0.181, "y": 0.352 },
+      "gateEnd": { "x": 0.224, "y": 0.328 }
+    }
+  ],
+
+  "drainY": 0.515,
+  "ballsPerGame": 3,
+
+  "scoring": {
+    "multipliers": [1, 2, 3, 5, 10],
+    "attackBumperByTier": [500, 1000, 1500, 2000],
+    "launchBumperByTier": [1500, 2500, 3500, 4500],
+    "topLaneSetBonus": 2500,
+    "launchLaneSetBonus": 2500,
+    "standupSetBonus": 2500,
+    "rampCompletionPoints": 5000,
+    "reflexShotPoints": 25000,
+    "hyperspaceReflexPoints": 20000,
+    "reflexWindowSec": 4.5,
+    "spaceWarpInlanePoints": 15000,
+    "initialBonusPool": 10000,
+    "baseDrainResetBonus": 25000,
+    "initialJackpotPool": 20000,
+    "hyperspaceLevels": [10000, 20000, 20000, 50000, 150000],
+    "gravityWellPoints": 50000,
+    "blackHolePoints": 20000,
+    "wormholeSamePoints": 5000,
+    "wormholeTeleportPoints": 7500,
+    "wormholeUnlitPoints": 2500,
+    "medalRewards": [10000, 50000, 0],
+    "skillShotWindowSec": 4.0
+  },
+
+  "topLaneDividers": [
+    { "x": -0.094, "yTop": -0.438, "yBottom": -0.376, "radius": 0.0035 },
+    { "x": -0.048, "yTop": -0.438, "yBottom": -0.376, "radius": 0.0035 },
+    { "x": -0.002, "yTop": -0.438, "yBottom": -0.376, "radius": 0.0035 },
+    { "x": 0.044, "yTop": -0.438, "yBottom": -0.376, "radius": 0.0035 }
+  ],
+
+  "rolloverLanes": [
+    {
+      "id": "top_lane_1",
+      "group": "top",
+      "layer": "playfield",
+      "x": -0.071,
+      "y": -0.407,
+      "radius": 0.017,
+      "points": 2000,
+      "skillShotPoints": 5000,
+      "color": 16765286,
+      "emissive": 16755200
+    },
+    {
+      "id": "top_lane_2",
+      "group": "top",
+      "layer": "playfield",
+      "x": -0.025,
+      "y": -0.407,
+      "radius": 0.017,
+      "points": 2000,
+      "skillShotPoints": 5000,
+      "color": 16765286,
+      "emissive": 16755200
+    },
+    {
+      "id": "top_lane_3",
+      "group": "top",
+      "layer": "playfield",
+      "x": 0.021,
+      "y": -0.407,
+      "radius": 0.017,
+      "points": 2000,
+      "skillShotPoints": 5000,
+      "color": 16765286,
+      "emissive": 16755200
+    },
+    {
+      "id": "launch_lane_1",
+      "group": "launch",
+      "layer": "launch_deck",
+      "x": -0.252,
+      "y": 0.052,
+      "radius": 0.015,
+      "points": 500,
+      "color": 16765286,
+      "emissive": 16755200
+    },
+    {
+      "id": "launch_lane_2",
+      "group": "launch",
+      "layer": "launch_deck",
+      "x": -0.209,
+      "y": 0.056,
+      "radius": 0.015,
+      "points": 500,
+      "color": 16765286,
+      "emissive": 16755200
+    },
+    {
+      "id": "launch_lane_3",
+      "group": "launch",
+      "layer": "launch_deck",
+      "x": -0.166,
+      "y": 0.06,
+      "radius": 0.015,
+      "points": 500,
+      "color": 16765286,
+      "emissive": 16755200
+    },
+    {
+      "id": "fuel_lane_1",
+      "group": "fuel",
+      "layer": "playfield",
+      "x": -0.244,
+      "y": -0.145,
+      "radius": 0.014,
+      "points": 500,
+      "color": 16765286,
+      "emissive": 16755200
+    },
+    {
+      "id": "fuel_lane_2",
+      "group": "fuel",
+      "layer": "playfield",
+      "x": -0.232,
+      "y": -0.11,
+      "radius": 0.014,
+      "points": 500,
+      "color": 16755200,
+      "emissive": 16742144
+    },
+    {
+      "id": "fuel_lane_3",
+      "group": "fuel",
+      "layer": "playfield",
+      "x": -0.218,
+      "y": -0.075,
+      "radius": 0.014,
+      "points": 500,
+      "color": 16742144,
+      "emissive": 16724736
+    },
+    {
+      "id": "fuel_lane_4",
+      "group": "fuel",
+      "layer": "playfield",
+      "x": -0.202,
+      "y": -0.04,
+      "radius": 0.014,
+      "points": 500,
+      "color": 16729400,
+      "emissive": 16716880
+    },
+    {
+      "id": "fuel_lane_5",
+      "group": "fuel",
+      "layer": "playfield",
+      "x": -0.184,
+      "y": -0.005,
+      "radius": 0.014,
+      "points": 500,
+      "color": 15748290,
+      "emissive": 15007853
+    },
+    {
+      "id": "fuel_lane_6",
+      "group": "fuel",
+      "layer": "playfield",
+      "x": -0.165,
+      "y": 0.03,
+      "radius": 0.014,
+      "points": 500,
+      "color": 14188780,
+      "emissive": 12615935
+    },
+    {
+      "id": "space_warp",
+      "group": "warp",
+      "layer": "playfield",
+      "x": -0.184,
+      "y": -0.282,
+      "radius": 0.017,
+      "points": 10000,
+      "color": 3139426,
+      "emissive": 1961820
+    },
+    {
+      "id": "left_outlane",
+      "group": "outlane",
+      "layer": "playfield",
+      "x": -0.254,
+      "y": 0.285,
+      "radius": 0.015,
+      "points": 20000,
+      "color": 16735351,
+      "emissive": 16720452
+    },
+    {
+      "id": "left_bonus_lane",
+      "group": "bonus",
+      "layer": "playfield",
+      "x": -0.21,
+      "y": 0.285,
+      "radius": 0.015,
+      "points": 10000,
+      "color": 16765286,
+      "emissive": 16755200
+    },
+    {
+      "id": "left_inlane",
+      "group": "inlane",
+      "layer": "playfield",
+      "x": -0.166,
+      "y": 0.285,
+      "radius": 0.015,
+      "points": 5000,
+      "color": 5032432,
+      "emissive": 46296
+    },
+    {
+      "id": "right_inlane",
+      "group": "inlane",
+      "layer": "playfield",
+      "x": 0.155,
+      "y": 0.285,
+      "radius": 0.015,
+      "points": 5000,
+      "color": 5032432,
+      "emissive": 46296
+    },
+    {
+      "id": "right_outlane",
+      "group": "outlane",
+      "layer": "playfield",
+      "x": 0.204,
+      "y": 0.285,
+      "radius": 0.015,
+      "points": 20000,
+      "color": 16735351,
+      "emissive": 16720452
+    }
+  ],
+
+  "bumpers": [
+    {
+      "id": "bumper_attack_1",
+      "group": "attack",
+      "layer": "playfield",
+      "x": -0.024,
+      "y": -0.15,
+      "radius": 0.021,
+      "points": 500,
+      "impulseSpeed": 1.88,
+      "color": 15790320,
+      "emissive": 14555416
+    },
+    {
+      "id": "bumper_attack_2",
+      "group": "attack",
+      "layer": "playfield",
+      "x": 0.028,
+      "y": -0.262,
+      "radius": 0.021,
+      "points": 500,
+      "impulseSpeed": 1.88,
+      "color": 15790320,
+      "emissive": 14555416
+    },
+    {
+      "id": "bumper_attack_3",
+      "group": "attack",
+      "layer": "playfield",
+      "x": -0.078,
+      "y": -0.242,
+      "radius": 0.021,
+      "points": 500,
+      "impulseSpeed": 1.88,
+      "color": 15790320,
+      "emissive": 14555416
+    },
+    {
+      "id": "bumper_attack_4",
+      "group": "attack",
+      "layer": "playfield",
+      "x": -0.198,
+      "y": -0.418,
+      "radius": 0.02,
+      "points": 1500,
+      "impulseSpeed": 1.84,
+      "color": 15790320,
+      "emissive": 1931519,
+      "isSatellite": true
+    },
+    {
+      "id": "bumper_launch_5",
+      "group": "launch",
+      "layer": "launch_deck",
+      "x": -0.162,
+      "y": 0.124,
+      "radius": 0.014,
+      "points": 1500,
+      "impulseSpeed": 1.42,
+      "color": 15068671,
+      "emissive": 3695359,
+      "isSatellite": true
+    },
+    {
+      "id": "bumper_launch_6",
+      "group": "launch",
+      "layer": "launch_deck",
+      "x": -0.256,
+      "y": 0.118,
+      "radius": 0.014,
+      "points": 1500,
+      "impulseSpeed": 1.42,
+      "color": 15068671,
+      "emissive": 3695359,
+      "isSatellite": true
+    },
+    {
+      "id": "bumper_launch_7",
+      "group": "launch",
+      "layer": "launch_deck",
+      "x": -0.214,
+      "y": 0.178,
+      "radius": 0.014,
+      "points": 1500,
+      "impulseSpeed": 1.42,
+      "color": 15068671,
+      "emissive": 3695359,
+      "isSatellite": true
+    }
+  ],
+
+  "slingshots": [
+    {
+      "id": "slingshot_left",
+      "side": "left",
+      "vertices": [
+        { "x": -0.144, "y": 0.23 },
+        { "x": -0.144, "y": 0.318 },
+        { "x": -0.094, "y": 0.34 }
+      ],
+      "kickNormal": { "x": 0.82, "y": -0.57 },
+      "kickSpeed": 2.02,
+      "points": 500,
+      "color": 14555416,
+      "emissive": 4959743
+    },
+    {
+      "id": "slingshot_right",
+      "side": "right",
+      "vertices": [
+        { "x": 0.128, "y": 0.23 },
+        { "x": 0.128, "y": 0.318 },
+        { "x": 0.078, "y": 0.34 }
+      ],
+      "kickNormal": { "x": -0.82, "y": -0.57 },
+      "kickSpeed": 2.02,
+      "points": 500,
+      "color": 14555416,
+      "emissive": 4959743
+    },
+    {
+      "id": "rebounder_upper_left",
+      "side": "left",
+      "vertices": [
+        { "x": -0.194, "y": -0.142 },
+        { "x": -0.184, "y": -0.126 },
+        { "x": -0.118, "y": -0.088 }
+      ],
+      "kickNormal": { "x": 0.49, "y": -0.87 },
+      "kickSpeed": 1.85,
+      "points": 500,
+      "color": 14555416,
+      "emissive": 16755200
+    },
+    {
+      "id": "rebounder_upper_right",
+      "side": "right",
+      "vertices": [
+        { "x": 0.14, "y": -0.198 },
+        { "x": 0.15, "y": -0.186 },
+        { "x": 0.106, "y": -0.114 }
+      ],
+      "kickNormal": { "x": -0.86, "y": 0.51 },
+      "kickSpeed": 1.85,
+      "points": 500,
+      "color": 14555416,
+      "emissive": 16755200
+    }
+  ],
+
+  "wormholes": [
+    {
+      "id": "wormhole_1",
+      "colorName": "red",
+      "x": 0.072,
+      "y": -0.34,
+      "radius": 0.017,
+      "ejectDir": { "x": -0.68, "y": 0.73 },
+      "arrowPos": { "x": 0.052, "y": -0.318 },
+      "ejectSpeed": 1.78,
+      "holdSec": 2.0,
+      "color": 16721476,
+      "emissive": 16719938
+    },
+    {
+      "id": "wormhole_2",
+      "colorName": "green",
+      "x": -0.132,
+      "y": -0.368,
+      "radius": 0.017,
+      "ejectDir": { "x": -0.68, "y": -0.73 },
+      "arrowPos": { "x": -0.158, "y": -0.376 },
+      "ejectSpeed": 1.72,
+      "holdSec": 2.0,
+      "color": 1372268,
+      "emissive": 1175656
+    },
+    {
+      "id": "wormhole_3",
+      "colorName": "yellow",
+      "x": 0.158,
+      "y": 0.132,
+      "radius": 0.017,
+      "ejectDir": { "x": -0.72, "y": 0.69 },
+      "arrowPos": { "x": 0.134, "y": 0.154 },
+      "ejectSpeed": 1.78,
+      "holdSec": 2.0,
+      "color": 16766996,
+      "emissive": 16758804
+    }
+  ],
+
+  "kickouts": {
+    "gravityWell": {
+      "id": "gravity_well",
+      "x": -0.025,
+      "y": 0.165,
+      "pullRadius": 0.85,
+      "captureRadius": 0.019,
+      "pullAccel": 2.15,
+      "holdSec": 1.2,
+      "ejectDir": { "x": 0.0, "y": -1.0 },
+      "ejectSpeed": 2.25,
+      "ejectScatterDeg": 180
+    },
+    "hyperspace": {
+      "id": "hyperspace_kickout",
+      "x": 0.112,
+      "y": -0.362,
+      "captureRadius": 0.02,
+      "holdSec": 1.1,
+      "ejectDir": { "x": 0.58, "y": 0.81 },
+      "ejectSpeed": 1.85,
+      "ledPositions": [
+        { "x": 0.172, "y": -0.27 },
+        { "x": 0.184, "y": -0.22 },
+        { "x": 0.188, "y": -0.17 },
+        { "x": 0.184, "y": -0.12 }
+      ],
+      "reflexLedPos": { "x": 0.178, "y": -0.068 },
+      "chaseLedPositions": [
+        { "x": 0.144, "y": -0.032 },
+        { "x": 0.156, "y": -0.062 },
+        { "x": 0.164, "y": -0.092 }
+      ]
+    },
+    "blackHole": {
+      "id": "black_hole_kickout",
+      "x": -0.148,
+      "y": -0.024,
+      "captureRadius": 0.017,
+      "holdSec": 1.05,
+      "ejectDir": { "x": 0.8, "y": -0.6 },
+      "ejectSpeed": 1.82
+    }
+  },
+
+  "inlaneGuides": {
+    "leftDivider": [
+      { "x": -0.232, "y": 0.218 },
+      { "x": -0.232, "y": 0.342 },
+      { "x": -0.12, "y": 0.392 }
+    ],
+    "leftBonusDivider": [
+      { "x": -0.188, "y": 0.23 },
+      { "x": -0.188, "y": 0.312 }
+    ],
+    "rightDivider": [
+      { "x": 0.181, "y": 0.218 },
+      { "x": 0.181, "y": 0.342 },
+      { "x": 0.07, "y": 0.392 }
+    ],
+    "leftApron": [
+      { "x": -0.278, "y": 0.392 },
+      { "x": -0.072, "y": 0.504 },
+      { "x": -0.072, "y": 0.55 }
+    ],
+    "rightApron": [
+      { "x": 0.226, "y": 0.392 },
+      { "x": 0.022, "y": 0.504 },
+      { "x": 0.022, "y": 0.55 }
+    ],
+    "railRadius": 0.0038
+  },
+
+  "sideCheeks": [
+    {
+      "id": "left_alcove_divider",
+      "vertices": [
+        { "x": -0.148, "y": -0.352 },
+        { "x": -0.118, "y": -0.344 },
+        { "x": -0.136, "y": -0.314 }
+      ],
+      "restitution": 0.56,
+      "color": 14555416
+    },
+    {
+      "id": "medal_bumper_island",
+      "vertices": [
+        { "x": -0.056, "y": -0.116 },
+        { "x": 0.008, "y": -0.098 },
+        { "x": -0.012, "y": -0.126 },
+        { "x": -0.042, "y": -0.13 }
+      ],
+      "restitution": 0.62,
+      "color": 14555416
+    },
+    {
+      "id": "right_booster_backing",
+      "vertices": [
+        { "x": 0.226, "y": -0.015 },
+        { "x": 0.178, "y": 0.002 },
+        { "x": 0.178, "y": 0.095 },
+        { "x": 0.226, "y": 0.106 }
+      ],
+      "restitution": 0.52,
+      "color": 14555416
+    },
+    {
+      "id": "left_outlane_deflector",
+      "vertices": [
+        { "x": -0.276, "y": 0.145 },
+        { "x": -0.236, "y": 0.17 },
+        { "x": -0.276, "y": 0.192 }
+      ],
+      "restitution": 0.58,
+      "color": 14555416
+    },
+    {
+      "id": "right_outlane_deflector",
+      "vertices": [
+        { "x": 0.226, "y": 0.158 },
+        { "x": 0.186, "y": 0.178 },
+        { "x": 0.226, "y": 0.198 }
+      ],
+      "restitution": 0.58,
+      "color": 14555416
+    }
+  ],
+
+  "guideIslands": [
+    {
+      "id": "hyperspace_inner_wall",
+      "points": [
+        { "x": 0.096, "y": -0.386 },
+        { "x": 0.128, "y": -0.332 },
+        { "x": 0.148, "y": -0.26 },
+        { "x": 0.15, "y": -0.185 },
+        { "x": 0.126, "y": -0.118 }
+      ],
+      "radius": 0.0065
+    },
+    {
+      "id": "left_orbit_inner_wall",
+      "points": [
+        { "x": -0.214, "y": -0.258 },
+        { "x": -0.212, "y": -0.212 },
+        { "x": -0.208, "y": -0.168 },
+        { "x": -0.194, "y": -0.132 },
+        { "x": -0.134, "y": -0.096 }
+      ],
+      "radius": 0.0055
+    },
+    {
+      "id": "hyperspace_outer_guide",
+      "points": [
+        { "x": 0.152, "y": -0.402 },
+        { "x": 0.196, "y": -0.332 },
+        { "x": 0.216, "y": -0.242 },
+        { "x": 0.216, "y": -0.14 },
+        { "x": 0.204, "y": -0.058 }
+      ],
+      "radius": 0.0055
+    },
+    {
+      "id": "wormhole2_right_back",
+      "points": [
+        { "x": -0.094, "y": -0.376 },
+        { "x": -0.092, "y": -0.344 }
+      ],
+      "radius": 0.0042
+    },
+    {
+      "id": "wormhole1_left_jaw",
+      "points": [
+        { "x": 0.044, "y": -0.376 },
+        { "x": 0.054, "y": -0.354 }
+      ],
+      "radius": 0.0042
+    },
+    {
+      "id": "escape_chute_divider",
+      "points": [
+        { "x": 0.156, "y": 0.108 },
+        { "x": 0.184, "y": 0.094 },
+        { "x": 0.184, "y": 0.162 }
+      ],
+      "radius": 0.0042
+    },
+    {
+      "id": "under_ramp_guide",
+      "points": [
+        { "x": -0.174, "y": -0.052 },
+        { "x": -0.16, "y": -0.006 }
+      ],
+      "radius": 0.0042
+    }
+  ],
+
+  "dropTargetBanks": [
+    {
+      "id": "bank_booster",
+      "clearBonus": 5000,
+      "resetDelaySec": 0.45,
+      "targets": [
+        {
+          "id": "drop_booster_1",
+          "bankId": "bank_booster",
+          "x": 0.168,
+          "y": 0.012,
+          "width": 0.026,
+          "thickness": 0.009,
+          "angle": 1.57,
+          "points": 500,
+          "color": 15789635,
+          "emissive": 16769024
+        },
+        {
+          "id": "drop_booster_2",
+          "bankId": "bank_booster",
+          "x": 0.168,
+          "y": 0.044,
+          "width": 0.026,
+          "thickness": 0.009,
+          "angle": 1.57,
+          "points": 500,
+          "color": 15789635,
+          "emissive": 16769024
+        },
+        {
+          "id": "drop_booster_3",
+          "bankId": "bank_booster",
+          "x": 0.168,
+          "y": 0.076,
+          "width": 0.026,
+          "thickness": 0.009,
+          "angle": 1.57,
+          "points": 500,
+          "color": 15789635,
+          "emissive": 16769024
+        }
+      ]
+    },
+    {
+      "id": "bank_medal",
+      "clearBonus": 10000,
+      "resetDelaySec": 0.45,
+      "targets": [
+        {
+          "id": "drop_medal_1",
+          "bankId": "bank_medal",
+          "x": -0.052,
+          "y": -0.106,
+          "width": 0.024,
+          "thickness": 0.009,
+          "angle": 0.28,
+          "points": 1500,
+          "color": 15789635,
+          "emissive": 16769024
+        },
+        {
+          "id": "drop_medal_2",
+          "bankId": "bank_medal",
+          "x": -0.024,
+          "y": -0.098,
+          "width": 0.024,
+          "thickness": 0.009,
+          "angle": 0.28,
+          "points": 1500,
+          "color": 15789635,
+          "emissive": 16769024
+        },
+        {
+          "id": "drop_medal_3",
+          "bankId": "bank_medal",
+          "x": 0.004,
+          "y": -0.09,
+          "width": 0.024,
+          "thickness": 0.009,
+          "angle": 0.28,
+          "points": 1500,
+          "color": 15789635,
+          "emissive": 16769024
+        }
+      ]
+    },
+    {
+      "id": "bank_multiplier",
+      "clearBonus": 1500,
+      "resetDelaySec": 0.45,
+      "targets": [
+        {
+          "id": "drop_mult_1",
+          "bankId": "bank_multiplier",
+          "x": -0.132,
+          "y": -0.304,
+          "width": 0.024,
+          "thickness": 0.009,
+          "angle": -0.56,
+          "points": 500,
+          "color": 15789635,
+          "emissive": 16769024
+        },
+        {
+          "id": "drop_mult_2",
+          "bankId": "bank_multiplier",
+          "x": -0.108,
+          "y": -0.319,
+          "width": 0.024,
+          "thickness": 0.009,
+          "angle": -0.56,
+          "points": 500,
+          "color": 15789635,
+          "emissive": 16769024
+        },
+        {
+          "id": "drop_mult_3",
+          "bankId": "bank_multiplier",
+          "x": -0.084,
+          "y": -0.334,
+          "width": 0.024,
+          "thickness": 0.009,
+          "angle": -0.56,
+          "points": 500,
+          "color": 15789635,
+          "emissive": 16769024
+        }
+      ]
+    }
+  ],
+
+  "standupTargets": [
+    {
+      "id": "hazard_left_1",
+      "bank": "hazard_left",
+      "x": -0.204,
+      "y": -0.218,
+      "width": 0.022,
+      "thickness": 0.008,
+      "angle": 1.54,
+      "points": 750,
+      "color": 14555416,
+      "emissive": 16734564
+    },
+    {
+      "id": "hazard_left_2",
+      "bank": "hazard_left",
+      "x": -0.2,
+      "y": -0.186,
+      "width": 0.022,
+      "thickness": 0.008,
+      "angle": 1.48,
+      "points": 750,
+      "color": 14555416,
+      "emissive": 16734564
+    },
+    {
+      "id": "hazard_left_3",
+      "bank": "hazard_left",
+      "x": -0.192,
+      "y": -0.156,
+      "width": 0.022,
+      "thickness": 0.008,
+      "angle": 1.38,
+      "points": 750,
+      "color": 14555416,
+      "emissive": 16734564
+    },
+    {
+      "id": "hazard_right_1",
+      "bank": "hazard_right",
+      "x": 0.12,
+      "y": -0.285,
+      "width": 0.022,
+      "thickness": 0.008,
+      "angle": 1.85,
+      "points": 750,
+      "color": 14555416,
+      "emissive": 16734564
+    },
+    {
+      "id": "hazard_right_2",
+      "bank": "hazard_right",
+      "x": 0.132,
+      "y": -0.256,
+      "width": 0.022,
+      "thickness": 0.008,
+      "angle": 1.76,
+      "points": 750,
+      "color": 14555416,
+      "emissive": 16734564
+    },
+    {
+      "id": "hazard_right_3",
+      "bank": "hazard_right",
+      "x": 0.138,
+      "y": -0.226,
+      "width": 0.022,
+      "thickness": 0.008,
+      "angle": 1.66,
+      "points": 750,
+      "color": 14555416,
+      "emissive": 16734564
+    },
+    {
+      "id": "fuel_spot_1",
+      "bank": "fuel_spot",
+      "x": -0.256,
+      "y": -0.422,
+      "width": 0.022,
+      "thickness": 0.008,
+      "angle": 1.52,
+      "points": 750,
+      "color": 16742144,
+      "emissive": 16755200
+    },
+    {
+      "id": "fuel_spot_2",
+      "bank": "fuel_spot",
+      "x": -0.194,
+      "y": -0.486,
+      "width": 0.024,
+      "thickness": 0.008,
+      "angle": 0.05,
+      "points": 750,
+      "color": 16742144,
+      "emissive": 16755200
+    },
+    {
+      "id": "fuel_spot_3",
+      "bank": "fuel_spot",
+      "x": -0.145,
+      "y": -0.464,
+      "width": 0.022,
+      "thickness": 0.008,
+      "angle": 0.58,
+      "points": 750,
+      "color": 16742144,
+      "emissive": 16755200
+    },
+    {
+      "id": "mission_spot_1",
+      "bank": "mission_spot",
+      "x": -0.148,
+      "y": 0.098,
+      "width": 0.022,
+      "thickness": 0.008,
+      "angle": 1.57,
+      "points": 1000,
+      "color": 16765286,
+      "emissive": 16755200
+    },
+    {
+      "id": "mission_spot_2",
+      "bank": "mission_spot",
+      "x": -0.148,
+      "y": 0.126,
+      "width": 0.022,
+      "thickness": 0.008,
+      "angle": 1.57,
+      "points": 1000,
+      "color": 16765286,
+      "emissive": 16755200
+    },
+    {
+      "id": "mission_spot_3",
+      "bank": "mission_spot",
+      "x": -0.148,
+      "y": 0.154,
+      "width": 0.022,
+      "thickness": 0.008,
+      "angle": 1.57,
+      "points": 1000,
+      "color": 16765286,
+      "emissive": 16755200
+    },
+    {
+      "id": "standup_wormhole",
+      "bank": "wormhole",
+      "x": 0.114,
+      "y": -0.104,
+      "width": 0.022,
+      "thickness": 0.008,
+      "angle": 0.72,
+      "points": 750,
+      "color": 16766996,
+      "emissive": 16758804
+    }
+  ],
+
+  "spinners": [
+    {
+      "id": "spinner_left_orbit",
+      "x": -0.244,
+      "y": -0.19,
+      "width": 0.044,
+      "angle": 0.0,
+      "basePointsPerHalfRev": 500,
+      "upgradedPointsPerHalfRev": 2500,
+      "velocityBonusFactor": 18,
+      "spinGain": 15.0,
+      "damping": 3.0,
+      "color": 16119285
+    },
+    {
+      "id": "spinner_hyperspace",
+      "x": 0.168,
+      "y": -0.098,
+      "width": 0.048,
+      "angle": 0.42,
+      "basePointsPerHalfRev": 500,
+      "upgradedPointsPerHalfRev": 2500,
+      "velocityBonusFactor": 18,
+      "spinGain": 15.5,
+      "damping": 3.0,
+      "color": 16119285
+    }
+  ],
+
+  "leftRamp": {
+    "trackHalfWidth": 0.026,
+    "railThickness": 0.0045,
+    "samplesPerSegment": 12,
+    "entrySensor": { "x": -0.088, "y": 0.028, "radius": 0.028 },
+    "entryMinUpwardSpeed": 0.36,
+    "fallbackExitY": 0.044,
+    "exitSensor": { "x": -0.214, "y": 0.012, "radius": 0.026 },
+    "controlPoints": [
+      { "x": -0.086, "y": 0.032, "height": 0.0 },
+      { "x": -0.116, "y": -0.034, "height": 0.016 },
+      { "x": -0.162, "y": -0.078, "height": 0.034 },
+      { "x": -0.206, "y": -0.068, "height": 0.042 },
+      { "x": -0.218, "y": -0.022, "height": 0.044 },
+      { "x": -0.214, "y": 0.018, "height": 0.044 }
+    ]
+  },
+
+  "launchDeck": {
+    "height": 0.044,
+    "outline": [
+      { "x": -0.274, "y": -0.038 },
+      { "x": -0.274, "y": 0.168 },
+      { "x": -0.246, "y": 0.218 },
+      { "x": -0.23, "y": 0.256 },
+      { "x": -0.19, "y": 0.256 },
+      { "x": -0.174, "y": 0.218 },
+      { "x": -0.144, "y": 0.168 },
+      { "x": -0.144, "y": 0.026 },
+      { "x": -0.186, "y": -0.022 }
+    ],
+    "laneDividers": [
+      { "x": -0.23, "yTop": 0.032, "yBottom": 0.076, "radius": 0.0028 },
+      { "x": -0.188, "yTop": 0.036, "yBottom": 0.08, "radius": 0.0028 }
+    ],
+    "dropHole": {
+      "x": -0.21,
+      "y": 0.238,
+      "radius": 0.017,
+      "holdSec": 0.28,
+      "dropTargetX": -0.21,
+      "dropTargetY": 0.252
+    }
+  },
+
+  "missionActiveLed": {
+    "x": -0.064,
+    "y": 0.036
+  },
+
+  "bankLadderLeds": {
+    "multiplier": [
+      { "x": -0.122, "y": -0.281 },
+      { "x": -0.104, "y": -0.292 },
+      { "x": -0.086, "y": -0.303 },
+      { "x": -0.068, "y": -0.314 }
+    ],
+    "booster": [
+      { "x": 0.144, "y": 0.008 },
+      { "x": 0.144, "y": 0.032 },
+      { "x": 0.144, "y": 0.056 },
+      { "x": 0.144, "y": 0.08 }
+    ],
+    "medal": [
+      { "x": -0.048, "y": -0.075 },
+      { "x": -0.022, "y": -0.068 },
+      { "x": 0.004, "y": -0.061 }
+    ]
+  },
+
+  "centerRings": {
+    "centerX": -0.025,
+    "centerY": 0.165,
+    "innerRadius": 0.054,
+    "innerCount": 9,
+    "outerRadius": 0.084,
+    "outerCount": 18
+  },
+
+  "posts": [
+    { "x": -0.232, "y": 0.218, "radius": 0.007, "color": 14555416 },
+    { "x": -0.188, "y": 0.23, "radius": 0.006, "color": 14555416 },
+    { "x": 0.181, "y": 0.218, "radius": 0.007, "color": 14555416 },
+    { "x": -0.144, "y": 0.224, "radius": 0.006, "color": 14555416 },
+    { "x": 0.128, "y": 0.224, "radius": 0.006, "color": 14555416 },
+    { "x": 0.126, "y": -0.118, "radius": 0.007, "color": 14555416 },
+    { "x": 0.204, "y": -0.058, "radius": 0.0065, "color": 14555416 },
+    { "x": -0.214, "y": -0.258, "radius": 0.0065, "color": 14555416 },
+    { "x": -0.134, "y": -0.096, "radius": 0.0065, "color": 14555416 },
+    { "x": -0.12, "y": 0.034, "radius": 0.0058, "color": 14555416 },
+    { "x": -0.054, "y": 0.012, "radius": 0.0058, "color": 14555416 },
+    { "x": 0.184, "y": 0.162, "radius": 0.006, "color": 14555416 },
+    { "x": -0.148, "y": -0.352, "radius": 0.0058, "color": 14555416 }
+  ]
+}

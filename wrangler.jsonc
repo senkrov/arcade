@@ -1,0 +1,45 @@
+{
+  // Cloudflare Worker + Static Assets + D1 deployment configuration (arcade.senkrov.com)
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "arcade",
+  "main": "./worker/index.ts",
+  "compatibility_date": "2026-12-23",
+  "workers_dev": false,
+  "preview_urls": false,
+  "dev": {
+    "ip": "100.105.199.120",
+    "port": 8788,
+    "host": "100.105.199.120"
+  },
+  "assets": {
+    "directory": "./dist",
+    "binding": "ASSETS",
+    "run_worker_first": ["/api/*"],
+    "not_found_handling": "single-page-application"
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "arcade-db",
+      "database_id": "cdbf807c-540d-4b68-9145-5355ed345d57",
+      "migrations_dir": "migrations"
+    }
+  ],
+  "routes": [
+    {
+      "pattern": "arcade.senkrov.com",
+      "custom_domain": true
+    }
+  ],
+  "observability": {
+    "enabled": true,
+    "logs": {
+      "enabled": true,
+      "head_sampling_rate": 1
+    },
+    "traces": {
+      "enabled": true,
+      "head_sampling_rate": 0.1
+    }
+  }
+}

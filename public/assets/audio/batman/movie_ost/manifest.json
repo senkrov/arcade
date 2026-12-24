@@ -1,0 +1,23 @@
+{
+  "profile": "movie_ost",
+  "label": "1989 OST",
+  "generatedAt": "2026-11-27T05:14:31.118Z",
+  "totalFiles": 0,
+  "events": {
+    "main_theme": [],
+    "multiball_theme": [],
+    "joker_mode": [],
+    "jackpot": [],
+    "skill_shot": [],
+    "batcave_ramp": [],
+    "museum_open": [],
+    "joker_callout": [],
+    "batman_callout": [],
+    "bumper": [],
+    "slingshot": [],
+    "flipper": [],
+    "plunger": [],
+    "drain": [],
+    "attract": []
+  }
+}

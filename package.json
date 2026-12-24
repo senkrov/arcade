@@ -1,0 +1,36 @@
+{
+  "name": "arcade",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "module": "./src/index.ts",
+  "types": "./src/index.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.ts",
+      "import": "./src/index.ts",
+      "default": "./src/index.ts"
+    }
+  },
+  "scripts": {
+    "dev": "node ./node_modules/vite/bin/vite.js --host 100.105.199.120",
+    "build": "node ./node_modules/typescript/bin/tsc --noEmit && node ./node_modules/typescript/bin/tsc -p tsconfig.worker.json --noEmit && node ./node_modules/vite/bin/vite.js build",
+    "preview": "node ./node_modules/vite/bin/vite.js preview --host 100.105.199.120",
+    "start": "node server.mjs",
+    "test": "node ./node_modules/vitest/vitest.mjs run --no-file-parallelism",
+    "test:watch": "node ./node_modules/vitest/vitest.mjs",
+    "build:models": "blender --background --python blender_scripts/cabinet.py && blender --background --python blender_scripts/playfield_parts.py && blender --background --python blender_scripts/arcade_room.py && blender --background --python blender_scripts/batman_cabinet.py && blender --background --python blender_scripts/batman_playfield.py && blender --background --python blender_scripts/galaga_cabinet.py && blender --background --python blender_scripts/video_poker_cabinet.py",
+    "map:batman-audio": "node scripts/map_batman_audio.mjs"
+  },
+  "dependencies": {
+    "@dimforge/rapier2d-compat": "^0.14.0",
+    "three": "^0.170.0"
+  },
+  "devDependencies": {
+    "@types/three": "^0.170.0",
+    "typescript": "^5.6.3",
+    "vite": "^6.0.0",
+    "vitest": "^2.1.8",
+    "wrangler": "^4.170.0"
+  }
+}
